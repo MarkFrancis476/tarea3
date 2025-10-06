@@ -1,0 +1,29 @@
+name: flutter_application_1
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  extension_google_sign_in_as_googleapis_auth: ^2.0.12
+  flex_color_scheme: any
+  flutter:
+    sdk: flutter
+  go_router: ^12.1.1
+  google_sign_in: ^6.2.1
+  googleapis: ^12.0.0
+  googleapis_auth: ^1.4.1
+  http: ^1.1.0
+  provider: ^6.1.1
+  split_view: ^3.2.1
+  url_launcher: ^6.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
